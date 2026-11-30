@@ -70,7 +70,7 @@ const panel = (id) => async (strona) => {
 
 // Strona BO ma też ciemny wariant (prefers-color-scheme) i to on trafia na zrzuty
 const BO = "https://lucid-academy.github.io/ai-lab/bo-torun-2027.html";
-const PURDA = "https://lucid-academy.github.io/olsztyn/";
+const PURDA = "https://lucid-academy.github.io/purda/";
 const ZAGLE = "https://lucid-academy.github.io/ai-lab/zagle-2026-karta-morska.html";
 
 // Długie strony: nagłówek sekcji tuż pod górną krawędzią okna (odstęp na przyklejony pasek)
@@ -226,7 +226,7 @@ const PRZEPISY = [
   {
     id: "wedrowki-purda",
     rodzaj: "otwarte",
-    adres: "https://lucid-academy.github.io/olsztyn/",
+    adres: "https://lucid-academy.github.io/purda/",
     // Intro wideo: przycisk „Pomiń” kończy je tak samo jak koniec filmu
     przygotuj: async (strona) => {
       await strona.evaluate(() => document.getElementById("intro-skip")?.click());
