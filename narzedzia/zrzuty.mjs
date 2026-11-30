@@ -111,8 +111,8 @@ const ukryjHub = ukryjTekst(/\bhub\b/);
 // Styl portalu z przełącznika na karcie profilu (Historyczny, Fantasy, Cyberpunk)
 const stylWypraw = (nazwa) => klik(`#pan-profil :is(button, [role=button], label):has-text("${nazwa}")`);
 
-// Purda: karta z bestiariusza (tryb mapy „Bestiariusz”, potem pinezka miejsca)
-const kartaBestiariusza = (miejsce) => kroki(pominIntroPurdy, klik("#tryb-bestiariusz"), klik(`button.pin:has-text("${miejsce}")`, 1800));
+// Purda: pinezka miejsca na mapie otwiera arenę („Spotkanie na trakcie” i karta miejsca)
+const arenaPurdy = (idMiejsca) => kroki(pominIntroPurdy, klik(`button.pin[data-id="${idMiejsca}"]`, 2000));
 
 // Mapa zieleni: karta miejsca w zakładce Atlas, wybrana z listy po wartości
 const kartaAtlasu = (wartosc) => kroki(klik("#tab-atlas", 1200), async (strona) => {
@@ -351,17 +351,13 @@ const GALERIE = [
   { id: "bo-torun-2027-3", kafel: "bo-torun-2027", rodzaj: "otwarte", adres: BO, ciemny: true, przygotuj: doNaglowka("Mapa projektów", 96) },
   { id: "bo-torun-2027-4", kafel: "bo-torun-2027", rodzaj: "otwarte", adres: BO, ciemny: true, przygotuj: doNaglowka("Wszystkie 130", 96) },
 
-  /* ----- Wędrówki po gminie Purda (Glosariusz Olsztyna) ----- */
+  /* ----- Wędrówki po gminie Purda (v1.0) ----- */
   { id: "wedrowki-purda-1", kafel: "wedrowki-purda", rodzaj: "otwarte", adres: PURDA },
   { id: "wedrowki-purda-2", kafel: "wedrowki-purda", rodzaj: "otwarte", adres: PURDA, przygotuj: async (strona) => { await pominIntroPurdy(strona); } },
   {
-    // Karta z bestiariusza: ilustracja i opis Południcy ze Smutnej Góry (samo okno karty)
+    // Arena Smutnej Góry: ilustracja Południcy i karta miejsca ze zdjęciem i traktami (całe okno)
     id: "wedrowki-purda-3", kafel: "wedrowki-purda", rodzaj: "otwarte", adres: PURDA,
-    przygotuj: kartaBestiariusza("Smutna Góra"),
-    kadr: () => {
-      const r = document.querySelector(".modal__panel").getBoundingClientRect();
-      return { x: r.left, y: r.top, width: r.width, height: r.height };
-    },
+    przygotuj: arenaPurdy("smutna-gora"),
   },
 
   /* ----- Żagle 2026, Szczecin: strona to wąska kolumna, kadr obejmuje kolumnę ----- */

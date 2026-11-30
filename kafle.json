@@ -123,7 +123,7 @@
       "status": "otwarte",
       "zdanie": "Gra zaprojektowana przez uczennice szkoły w Klebarku Wielkim, przeniesiona z wersji papierowej na interaktywną mapę z quizem i bestiariuszem.",
       "obraz": "assets/kafle/wedrowki-purda.webp",
-      "alt": "Gra Wędrówki po gminie Purda: ilustrowana mapa gminy z ponumerowanymi punktami trasy, startem i metą oraz kartą postaci obok.",
+      "alt": "Gra Wędrówki po gminie Purda: ilustrowana mapa gminy z dziesięcioma ponumerowanymi punktami, startem i metą, a obok karta postaci i lista pięciu traktów.",
       "kadr": "poziomy",
       "przyciski": [
         { "etykieta": "Otwórz", "adres": "https://lucid-academy.github.io/purda/" }
@@ -131,18 +131,18 @@
       "galeria": [
         {
           "obraz": "assets/galeria/wedrowki-purda-1.webp",
-          "alt": "Ekran startowy gry: mroczna ilustracja bagien z wilkołakiem i upiorami, napis „Szepty Bagien · Gmina Purda · Warmia”, tytuł „Glosariusz Olsztyna” i przycisk „Rozpocznij podróż”.",
+          "alt": "Ekran startowy gry: mroczna ilustracja nocnych bagien z wilkołakiem, upiorem i kościołem w świetle księżyca, napis „Gmina Purda · Warmia”, tytuł „Wędrówki po gminie Purda”, podtytuł „Historia, legendy i trakty dziesięciu miejsc” i przycisk „Rozpocznij podróż”.",
           "podpis": "Ekran startowy"
         },
         {
           "obraz": "assets/galeria/wedrowki-purda-2.webp",
-          "alt": "Ilustrowana mapa gminy z ponumerowaną trasą od startu do mety, okrągłymi miniaturami miejsc i kartą postaci gracza z paskami umiejętności.",
-          "podpis": "Mapa trasy i karta postaci"
+          "alt": "Ilustrowana mapa gminy z dziesięcioma ponumerowanymi punktami, startem, metą i okrągłymi miniaturami miejsc. Po prawej karta postaci gracza z paskami umiejętności i lista pięciu traktów, u góry licznik XP i przycisk „Gmina w liczbach”.",
+          "podpis": "Mapa, karta postaci i trakty"
         },
         {
           "obraz": "assets/galeria/wedrowki-purda-3.webp",
-          "alt": "Karta z bestiariusza: ilustracja Południcy, postaci w białym welonie z sierpem pośród łanu zboża w pełnym słońcu, a obok opis zjawy, jej miejsce w wierzeniach słowiańskich, statystyki, wrażliwości i odporności.",
-          "podpis": "Bestiariusz: Południca ze Smutnej Góry"
+          "alt": "Spotkanie na trakcie. Po lewej ilustracja Południcy: blada postać w welonie, z sierpem, pośród łanu zboża. Po prawej karta miejsca Smutna Góra: opis, ramka „Warto zobaczyć”, przycisk dojazdu w Mapach Google, zdjęcie warmińskiej kapliczki przydrożnej i trakty, na których leży to miejsce.",
+          "podpis": "Smutna Góra: Południca i karta miejsca"
         }
       ]
     },

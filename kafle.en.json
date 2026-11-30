@@ -130,7 +130,7 @@
       "status": "otwarte",
       "zdanie": "A game designed by schoolgirls from the school in Klebark Wielki, moved from a paper version to an interactive map with a quiz and a bestiary.",
       "obraz": "assets/kafle/wedrowki-purda.webp",
-      "alt": "The game Journeys through Purda Municipality: an illustrated map of the municipality with numbered route points, a start and a finish, and a character card beside it.",
+      "alt": "The game Journeys through Purda Municipality: an illustrated map of the municipality with ten numbered points, a start and a finish, and beside it a character card and a list of five trails.",
       "kadr": "poziomy",
       "przyciski": [
         {
@@ -141,18 +141,18 @@
       "galeria": [
         {
           "obraz": "assets/galeria/wedrowki-purda-1.webp",
-          "alt": "Start screen: a dark illustration of a swamp with a werewolf and wraiths, the caption “Whispers of the Swamp · Purda Municipality · Warmia”, the title “Olsztyn Glossary” and a “Begin the journey” button.",
+          "alt": "Start screen: a dark illustration of a swamp at night with a werewolf, a wraith and a church in the moonlight, the caption “Purda Municipality · Warmia”, the title “Journeys through Purda Municipality”, the subtitle “History, legends and trails of ten places” and a “Begin the journey” button.",
           "podpis": "Start screen"
         },
         {
           "obraz": "assets/galeria/wedrowki-purda-2.webp",
-          "alt": "Illustrated map of the municipality with a numbered route from start to finish, round thumbnails of places and the player’s character card with skill bars.",
-          "podpis": "Route map and character card"
+          "alt": "Illustrated map of the municipality with ten numbered points, a start, a finish and round thumbnails of places. On the right, the player’s character card with skill bars and a list of five trails; at the top, an XP counter and a “Municipality in numbers” button.",
+          "podpis": "Map, character card and trails"
         },
         {
           "obraz": "assets/galeria/wedrowki-purda-3.webp",
-          "alt": "Bestiary card: an illustration of the Południca (Noon Witch), a figure in a white veil holding a sickle in a field of grain under the full sun, next to a description of the spirit, her place in Slavic beliefs, her stats, weaknesses and resistances.",
-          "podpis": "Bestiary: the Południca of Smutna Góra"
+          "alt": "An encounter on the trail. On the left, an illustration of the Południca (Noon Witch): a pale figure in a veil holding a sickle in a field of grain. On the right, the place card for Smutna Góra: a description, a “Worth seeing” box, a Google Maps directions button, a photo of a Warmian roadside shrine and the trails this place lies on.",
+          "podpis": "Smutna Góra: the Południca and the place card"
         }
       ]
     },
