@@ -1,6 +1,6 @@
 {
   "_instrukcja": [
-    "Kolejność kafli w tym pliku = kolejność w widoku Wszystko: najpierw otwarte dema, potem dema na życzenie.",
+    "Kolejność kafli w tym pliku = kolejność w widoku Wszystko. Najlepsze projekty idą na początek, bez względu na status (otwarte demo czy na życzenie).",
     "typ: jedna z nazw z listy kategorie (od niej zależy filtr).",
     "status: \"otwarte\" (przyciski z adresami) albo \"na-zyczenie\" (przycisk Napisz do nas prowadzi do #kontakt).",
     "Przy statusie na-zyczenie NIE wpisuj adresu strony. Ten plik jest publiczny.",
@@ -13,6 +13,216 @@
   ],
   "kategorie": ["Kultura i turystyka", "Gry miejskie", "Analizy", "Partycypacja"],
   "kafle": [
+    {
+      "nazwa": "Szczeciński Dziennik Sezonu",
+      "typ": "Analizy",
+      "status": "na-zyczenie",
+      "zdanie": "Analiza ruchu turystycznego dla zarządu: struktura i sezonowość przyjazdów w ujęciu miesięcznym i rocznym.",
+      "obraz": "assets/kafle/szczecinski-dziennik-sezonu.webp",
+      "alt": "Mapa Europy z liniami przyjazdów gości zagranicznych zbiegającymi się w Szczecinie; grubość linii odpowiada liczbie gości, a same liczby są rozmyte.",
+      "kadr": "poziomy",
+      "galeria": [
+        {
+          "obraz": "assets/galeria/szczecinski-dziennik-sezonu-1.webp",
+          "alt": "Widok „Skąd przypływają goście zagraniczni”: mapa Europy z liniami przyjazdów do Szczecina, przełączniki grupy (turyści, jednodniowi) i okresu oraz ranking krajów z udziałem w ogóle gości, od Niemiec, Ukrainy i Wielkiej Brytanii. Liczby gości rozmyte.",
+          "podpis": "Kraje pochodzenia gości zagranicznych"
+        },
+        {
+          "obraz": "assets/galeria/szczecinski-dziennik-sezonu-2.webp",
+          "alt": "Wykres „Sierpień względem lipca”: iloraz liczby odwiedzających w sierpniu i w lipcu w latach 2023–2026 dla sześciu grup, od turystów krajowych po jednodniowych gości z Niemiec, z opisem ograniczeń porównania.",
+          "podpis": "Sierpień na tle lipca w czterech kolejnych latach"
+        },
+        {
+          "obraz": "assets/galeria/szczecinski-dziennik-sezonu-3.webp",
+          "alt": "Róże miesięcy dla gości z poszczególnych krajów: dla każdego kraju rozkład rocznej liczby gości na miesiące i wyróżniony miesiąc szczytowy, np. sierpień dla Niemiec i wrzesień dla Ukrainy. Łączne liczby gości rozmyte.",
+          "podpis": "Rozkład przyjazdów w ciągu roku według krajów"
+        }
+      ]
+    },
+    {
+      "nazwa": "Wędrówki po gminie Purda",
+      "typ": "Gry miejskie",
+      "status": "otwarte",
+      "zdanie": "Gra zaprojektowana przez uczennice szkoły w Klebarku Wielkim, przeniesiona z wersji papierowej na interaktywną mapę z quizem i bestiariuszem.",
+      "obraz": "assets/kafle/wedrowki-purda.webp",
+      "alt": "Gra Wędrówki po gminie Purda: ilustrowana mapa gminy z dziesięcioma ponumerowanymi punktami, startem i metą, a obok karta postaci i lista pięciu traktów.",
+      "kadr": "poziomy",
+      "przyciski": [
+        { "etykieta": "Otwórz", "adres": "https://lucid-academy.github.io/purda/" }
+      ],
+      "galeria": [
+        {
+          "obraz": "assets/galeria/wedrowki-purda-1.webp",
+          "alt": "Ekran startowy gry: mroczna ilustracja nocnych bagien z wilkołakiem, upiorem i kościołem w świetle księżyca, napis „Gmina Purda · Warmia”, tytuł „Wędrówki po gminie Purda”, podtytuł „Historia, legendy i trakty dziesięciu miejsc” i przycisk „Rozpocznij podróż”.",
+          "podpis": "Ekran startowy"
+        },
+        {
+          "obraz": "assets/galeria/wedrowki-purda-2.webp",
+          "alt": "Ilustrowana mapa gminy z dziesięcioma ponumerowanymi punktami, startem, metą i okrągłymi miniaturami miejsc. Po prawej karta postaci gracza z paskami umiejętności i lista pięciu traktów, u góry licznik XP i przycisk „Gmina w liczbach”.",
+          "podpis": "Mapa, karta postaci i trakty"
+        },
+        {
+          "obraz": "assets/galeria/wedrowki-purda-3.webp",
+          "alt": "Spotkanie na trakcie. Po lewej ilustracja Południcy: blada postać w welonie, z sierpem, pośród łanu zboża. Po prawej karta miejsca Smutna Góra: opis, ramka „Warto zobaczyć”, przycisk dojazdu w Mapach Google, zdjęcie warmińskiej kapliczki przydrożnej i trakty, na których leży to miejsce.",
+          "podpis": "Smutna Góra: Południca i karta miejsca"
+        }
+      ]
+    },
+    {
+      "nazwa": "Budżet Obywatelski Torunia 2027",
+      "typ": "Partycypacja",
+      "status": "otwarte",
+      "zdanie": "Serwis demonstracyjny na oficjalnych danych: projekty w podziale na okręgi, zestawienie kosztów z dostępnymi środkami i zasady liczenia głosów.",
+      "obraz": "assets/kafle/bo-torun-2027.webp",
+      "alt": "Strona Budżetu Obywatelskiego Torunia 2027 w ciemnym wariancie: nagłówek „Głosowanie zakończone — czekamy na wyniki”, cztery liczby (130 pomysłów, 35 dla całego miasta, 95 w 13 okręgach, 6 głosów na mieszkańca) i wybór okręgu.",
+      "kadr": "poziomy",
+      "przyciski": [
+        { "etykieta": "Otwórz", "adres": "https://lucid-academy.github.io/ai-lab/bo-torun-2027.html" }
+      ],
+      "galeria": [
+        {
+          "obraz": "assets/galeria/bo-torun-2027-1.webp",
+          "alt": "Początek strony w ciemnym wariancie: pasek „Prototyp”, nagłówek „Głosowanie zakończone — czekamy na wyniki”, cztery liczby (130 pomysłów, 35 dla całego miasta, 95 w 13 okręgach, 6 głosów na mieszkańca) i wybór okręgu.",
+          "podpis": "Stan głosowania i wybór okręgu"
+        },
+        {
+          "obraz": "assets/galeria/bo-torun-2027-2.webp",
+          "alt": "Sekcja „Chętnych jest więcej niż pieniędzy”: wykres wartości zgłoszonych projektów wobec pieniędzy w budżecie i wykres liczby projektów w każdym okręgu.",
+          "podpis": "Wartość zgłoszonych projektów na tle budżetu"
+        },
+        {
+          "obraz": "assets/galeria/bo-torun-2027-3.webp",
+          "alt": "Mapa projektów: ciemny zarys Torunia z Wisłą i pomarańczowymi punktami lokalizacji, nad nią uwaga, że to próbka 30 ze 130 projektów.",
+          "podpis": "Mapa projektów (próbka 30 ze 130)"
+        },
+        {
+          "obraz": "assets/galeria/bo-torun-2027-4.webp",
+          "alt": "Lista „Wszystkie 130 pomysłów”: wyszukiwarka, filtry kategorii (sport, plac zabaw, zieleń, edukacja i inne) i karty projektów z kwotami.",
+          "podpis": "Katalog 130 projektów z wyszukiwarką i filtrami"
+        }
+      ]
+    },
+    {
+      "nazwa": "Interaktywne wyprawy miejskie",
+      "typ": "Gry miejskie",
+      "status": "na-zyczenie",
+      "zdanie": "Platforma gier miejskich dostępna przez cały sezon. Uczestnicy mają konta i system osiągnięć, a organizator otrzymuje statystyki.",
+      "obraz": "assets/kafle/wyprawy-torun.webp",
+      "alt": "Fragment profilu uczestnika gry na telefonie w stylu fantasy: ciemnozielona karta postaci z poziomem i paskiem doświadczenia oraz siatka ośmiu osiągnięć, pięć zdobytych.",
+      "kadr": "pionowy",
+      "galeria": [
+        {
+          "obraz": "assets/galeria/wyprawy-torun-1.webp",
+          "alt": "Portal gracza w stylu fantasy: przełącznik stylu (historyczny, cyberpunk, fantasy), ciemnozielona karta postaci z poziomem i paskiem doświadczenia oraz siatka osiągnięć.",
+          "podpis": "Profil uczestnika w stylu fantasy"
+        },
+        {
+          "obraz": "assets/galeria/wyprawy-torun-2.webp",
+          "alt": "Ilustracja z filmu otwierającego pierwszą wyprawę: pięć postaci na nocnej, mokrej od deszczu ulicy — mężczyzna w okularach, kobieta w sukni z księgą, postać w masce lekarza dżumy z kolbą zielonego płynu, mężczyzna w płaszczu z krzyżem i kosturem oraz młody mężczyzna w kamizelce. Na pierwszym planie stół ze świecą w latarni, zwojami i otwartą księgą.",
+          "podpis": "Postacie z pierwszej odsłony gry"
+        },
+        {
+          "obraz": "assets/galeria/wyprawy-torun-3.webp",
+          "alt": "Ten sam portal w stylu historycznym: jasne, piaskowe tło, karta postaci z ceglanym obramowaniem i siatka osiągnięć.",
+          "podpis": "Styl historyczny"
+        },
+        {
+          "obraz": "assets/galeria/wyprawy-torun-4.webp",
+          "alt": "Ten sam portal w stylu cyberpunk: granatowe tło z fioletowymi i turkusowymi akcentami.",
+          "podpis": "Styl cyberpunk: jedna platforma, różne narracje"
+        }
+      ]
+    },
+    {
+      "nazwa": "ISKRA: Atlas głosów, ul. Sienkiewicza",
+      "typ": "Partycypacja",
+      "status": "na-zyczenie",
+      "zdanie": "Opinie mieszkańców zebrane podczas 26 spacerów badawczych, opracowane jako materiał do planowania dzielnicy twórczej. Badanie terenowe przeprowadzili studenci psychologii.",
+      "obraz": "assets/kafle/iskra-atlas-glosow.webp",
+      "alt": "Dwa zdjęcia starej zajezdni tramwajowej obok siebie: z lewej obecny stan (ceglane hale z bramami i torowisko), z prawej wizualizacja AI tego samego miejsca jako wieczornego placu z girlandami świateł i ludźmi przy stolikach.",
+      "kadr": "poziomy",
+      "galeria": [
+        {
+          "obraz": "assets/galeria/iskra-atlas-glosow-1.webp",
+          "alt": "Blok „Stara zajezdnia tramwajowa” z sekcji Wizualizacje potencjału: zdjęcie obecnego stanu (ceglane hale z bramami i torowisko) oraz wizualizacja AI tego samego miejsca jako wieczornego placu spotkań z girlandami świateł.",
+          "podpis": "Stara zajezdnia: stan obecny i wizualizacja AI"
+        },
+        {
+          "obraz": "assets/galeria/iskra-atlas-glosow-2.webp",
+          "alt": "Sekcja „Charakterystyka uczestników”: pięć liczb, m.in. średnia i mediana wieku, oraz wykresy płci, ról i stażu na Bydgoskim Przedmieściu.",
+          "podpis": "Charakterystyka uczestników badania"
+        },
+        {
+          "obraz": "assets/galeria/iskra-atlas-glosow-3.webp",
+          "alt": "Wykres „Miejsca wskazywane przez respondentów”: od Parku Bydgoskiego, wskazanego w 24 z 26 raportów, w dół, z kolorem oceny.",
+          "podpis": "Najczęściej wskazywane miejsca"
+        }
+      ]
+    },
+    {
+      "nazwa": "Ciepło Bydgoszczy 2040",
+      "typ": "Analizy",
+      "status": "na-zyczenie",
+      "zdanie": "Analiza ekspozycji osiedli na ETS2 i scenariusz ciepłownictwa do 2040 roku, przygotowane na podstawie danych publicznych.",
+      "obraz": "assets/kafle/cieplo-bydgoszczy-2040.webp",
+      "alt": "Widok „Osiedla i ekspozycja na ETS2”: mapa osiedli Bydgoszczy w pięciu klasach liczby urządzeń na paliwo stałe na 1000 mieszkańców, obok panel z danymi dla całego miasta i legenda.",
+      "atrybucja": "Podkład mapy © autorzy OpenStreetMap",
+      "kadr": "poziomy",
+      "galeria": [
+        {
+          "obraz": "assets/galeria/cieplo-bydgoszczy-2040-1.webp",
+          "alt": "Widok „Osiedla i ekspozycja na ETS2”: pasek statusu danych, mapa osiedli Bydgoszczy na podkładzie OpenStreetMap w pięciu klasach liczby urządzeń na paliwo stałe na 1000 mieszkańców oraz panel miasta: 176,0 km², 18 395 urządzeń, 61,2 na 1000 mieszkańców i szacowany koszt ETS2 dla domu na węglu.",
+          "podpis": "Mapa osiedli: urządzenia na paliwo stałe i ekspozycja na ETS2"
+        },
+        {
+          "obraz": "assets/galeria/cieplo-bydgoszczy-2040-2.webp",
+          "alt": "Scenariusz 2040: suwaki założeń (modernizacja budynków, pompy ciepła, źródła niskoemisyjne, odzysk ciepła, cena uprawnień ETS2) i wynik dla 2040 roku: zapotrzebowanie na ciepło, redukcja emisji, nakłady, roczny koszt systemu oraz wykresy ścieżki emisji i miksu dostaw ciepła.",
+          "podpis": "Scenariusz 2040: założenia i wynik"
+        },
+        {
+          "obraz": "assets/galeria/cieplo-bydgoszczy-2040-3.webp",
+          "alt": "Początek widoku „Scenariusz ciepła do 2040”: roczny koszt ogrzewania domu jednorodzinnego na węglu dziś i od 2028 roku oraz ocena, czy system ciepłowniczy spełnia kryterium efektywnego systemu.",
+          "podpis": "Koszt ogrzewania gospodarstwa i ocena systemu ciepłowniczego"
+        }
+      ]
+    },
+    {
+      "nazwa": "Mapa zieleni Torunia",
+      "typ": "Kultura i turystyka",
+      "status": "na-zyczenie",
+      "zdanie": "Sezonowa mapa zieleni miejskiej: pokazuje, co kwitnie w danym tygodniu i ile potrwa sezon w poszczególnych miejscach. W planerze z wybranych punktów powstaje trasa spaceru.",
+      "obraz": "assets/kafle/mapa-zieleni.webp",
+      "alt": "Mapa zieleni Torunia: pasek „Co teraz” z miejscami, w których trwa sezon, filtry pory roku i dzielnic, mapa miasta z pinezkami i lista miejsc.",
+      "atrybucja": "Podkład mapy © autorzy OpenStreetMap",
+      "kadr": "poziomy",
+      "galeria": [
+        {
+          "obraz": "assets/galeria/mapa-zieleni-1.webp",
+          "alt": "Widok mapy: pasek „Co teraz” z czterema miejscami, w których trwa sezon, filtry pory roku i dzielnic, mapa Torunia z pinezkami i przykładowe trasy.",
+          "podpis": "Mapa miejsc, w których trwa sezon"
+        },
+        {
+          "obraz": "assets/galeria/mapa-zieleni-2.webp",
+          "alt": "Zakładka Atlas, karta „Dziki brzeg Wisły”: zdjęcie zarośniętego brzegu rzeki z piaszczystą łachą, krótki opis miejsca i dwa paski sezonów (kra na Wiśle, zielony brzeg) z liczbą dni do ich początku.",
+          "podpis": "Atlas: karta „Dziki brzeg Wisły”"
+        },
+        {
+          "obraz": "assets/galeria/mapa-zieleni-3.webp",
+          "alt": "Karta „Bzy na Bydgoskim Przedmieściu”: zbliżenie kwitnącego bzu, opis spaceru bocznymi uliczkami dzielnicy i pasek sezonu kwitnienia (25 kwietnia – 25 maja).",
+          "podpis": "Atlas: karta „Bzy na Bydgoskim Przedmieściu”"
+        },
+        {
+          "obraz": "assets/galeria/mapa-zieleni-4.webp",
+          "alt": "Zakładka Planer: kreator spaceru z tempem, czasem i dystansem oraz podgląd rozmowy z mapą, w której zdanie zamienia się w trasę.",
+          "podpis": "Planer spaceru: tempo, czas i dystans"
+        },
+        {
+          "obraz": "assets/galeria/mapa-zieleni-5.webp",
+          "alt": "Zakładka Paszport: zielony paszport z siatką pieczęci miejsc do odwiedzenia i zadaniem na teraz.",
+          "podpis": "Paszport z pieczęciami odwiedzonych miejsc"
+        }
+      ]
+    },
     {
       "nazwa": "IX Święto Chełmińskiego Przedmieścia",
       "typ": "Kultura i turystyka",
@@ -84,166 +294,6 @@
       ]
     },
     {
-      "nazwa": "Budżet Obywatelski Torunia 2027",
-      "typ": "Partycypacja",
-      "status": "otwarte",
-      "zdanie": "Serwis demonstracyjny na oficjalnych danych: projekty w podziale na okręgi, zestawienie kosztów z dostępnymi środkami i zasady liczenia głosów.",
-      "obraz": "assets/kafle/bo-torun-2027.webp",
-      "alt": "Strona Budżetu Obywatelskiego Torunia 2027 w ciemnym wariancie: nagłówek „Głosowanie zakończone — czekamy na wyniki”, cztery liczby (130 pomysłów, 35 dla całego miasta, 95 w 13 okręgach, 6 głosów na mieszkańca) i wybór okręgu.",
-      "kadr": "poziomy",
-      "przyciski": [
-        { "etykieta": "Otwórz", "adres": "https://lucid-academy.github.io/ai-lab/bo-torun-2027.html" }
-      ],
-      "galeria": [
-        {
-          "obraz": "assets/galeria/bo-torun-2027-1.webp",
-          "alt": "Początek strony w ciemnym wariancie: pasek „Prototyp”, nagłówek „Głosowanie zakończone — czekamy na wyniki”, cztery liczby (130 pomysłów, 35 dla całego miasta, 95 w 13 okręgach, 6 głosów na mieszkańca) i wybór okręgu.",
-          "podpis": "Stan głosowania i wybór okręgu"
-        },
-        {
-          "obraz": "assets/galeria/bo-torun-2027-2.webp",
-          "alt": "Sekcja „Chętnych jest więcej niż pieniędzy”: wykres wartości zgłoszonych projektów wobec pieniędzy w budżecie i wykres liczby projektów w każdym okręgu.",
-          "podpis": "Wartość zgłoszonych projektów na tle budżetu"
-        },
-        {
-          "obraz": "assets/galeria/bo-torun-2027-3.webp",
-          "alt": "Mapa projektów: ciemny zarys Torunia z Wisłą i pomarańczowymi punktami lokalizacji, nad nią uwaga, że to próbka 30 ze 130 projektów.",
-          "podpis": "Mapa projektów (próbka 30 ze 130)"
-        },
-        {
-          "obraz": "assets/galeria/bo-torun-2027-4.webp",
-          "alt": "Lista „Wszystkie 130 pomysłów”: wyszukiwarka, filtry kategorii (sport, plac zabaw, zieleń, edukacja i inne) i karty projektów z kwotami.",
-          "podpis": "Katalog 130 projektów z wyszukiwarką i filtrami"
-        }
-      ]
-    },
-    {
-      "nazwa": "Wędrówki po gminie Purda",
-      "typ": "Gry miejskie",
-      "status": "otwarte",
-      "zdanie": "Gra zaprojektowana przez uczennice szkoły w Klebarku Wielkim, przeniesiona z wersji papierowej na interaktywną mapę z quizem i bestiariuszem.",
-      "obraz": "assets/kafle/wedrowki-purda.webp",
-      "alt": "Gra Wędrówki po gminie Purda: ilustrowana mapa gminy z dziesięcioma ponumerowanymi punktami, startem i metą, a obok karta postaci i lista pięciu traktów.",
-      "kadr": "poziomy",
-      "przyciski": [
-        { "etykieta": "Otwórz", "adres": "https://lucid-academy.github.io/purda/" }
-      ],
-      "galeria": [
-        {
-          "obraz": "assets/galeria/wedrowki-purda-1.webp",
-          "alt": "Ekran startowy gry: mroczna ilustracja nocnych bagien z wilkołakiem, upiorem i kościołem w świetle księżyca, napis „Gmina Purda · Warmia”, tytuł „Wędrówki po gminie Purda”, podtytuł „Historia, legendy i trakty dziesięciu miejsc” i przycisk „Rozpocznij podróż”.",
-          "podpis": "Ekran startowy"
-        },
-        {
-          "obraz": "assets/galeria/wedrowki-purda-2.webp",
-          "alt": "Ilustrowana mapa gminy z dziesięcioma ponumerowanymi punktami, startem, metą i okrągłymi miniaturami miejsc. Po prawej karta postaci gracza z paskami umiejętności i lista pięciu traktów, u góry licznik XP i przycisk „Gmina w liczbach”.",
-          "podpis": "Mapa, karta postaci i trakty"
-        },
-        {
-          "obraz": "assets/galeria/wedrowki-purda-3.webp",
-          "alt": "Spotkanie na trakcie. Po lewej ilustracja Południcy: blada postać w welonie, z sierpem, pośród łanu zboża. Po prawej karta miejsca Smutna Góra: opis, ramka „Warto zobaczyć”, przycisk dojazdu w Mapach Google, zdjęcie warmińskiej kapliczki przydrożnej i trakty, na których leży to miejsce.",
-          "podpis": "Smutna Góra: Południca i karta miejsca"
-        }
-      ]
-    },
-    {
-      "nazwa": "Żagle 2026, Szczecin",
-      "typ": "Kultura i turystyka",
-      "status": "otwarte",
-      "zdanie": "Przewodnik po festiwalu: 31 jednostek i 14 miejsc wydarzeń. Na podstawie odpowiedzi na cztery pytania strona przygotowuje indywidualny plan zwiedzania.",
-      "obraz": "assets/kafle/zagle-2026.webp",
-      "alt": "Strona „Żagle 2026 · Szczecin nad Odrą”: nagłówek z datami 14–16 VIII 2026, menu (Mapa, Ułóż plan, Flota, Rejsy, Czego brakuje), przełącznik dni i rysowana mapa nabrzeży Odry z ponumerowanymi miejscami wydarzeń.",
-      "kadr": "poziomy",
-      "przyciski": [
-        { "etykieta": "Otwórz", "adres": "https://lucid-academy.github.io/ai-lab/zagle-2026-karta-morska.html" }
-      ],
-      "galeria": [
-        {
-          "obraz": "assets/galeria/zagle-2026-1.webp",
-          "alt": "Nagłówek „Żagle 2026 · Szczecin nad Odrą” (14–16 VIII 2026, 31 jednostek, 14 miejsc), przełącznik dni i rysowana mapa nabrzeży Odry z ponumerowanymi miejscami wydarzeń.",
-          "podpis": "Mapa nabrzeży z miejscami wydarzeń"
-        },
-        {
-          "obraz": "assets/galeria/zagle-2026-2.webp",
-          "alt": "Sekcja „Twój plan”: trzy przystanki w sobotę po południu z godzinami, miejscem i czasem przejścia między nimi oraz podpowiedź na wypadek deszczu.",
-          "podpis": "Indywidualny plan dnia na podstawie czterech odpowiedzi"
-        },
-        {
-          "obraz": "assets/galeria/zagle-2026-3.webp",
-          "alt": "„Flota Żagli 2026”: wyszukiwarka, filtry klas i typów oraz karty żaglowców ze zdjęciami, m.in. Kapitan Borchardt, Albert Johannes, Minerva i Loth Loriën.",
-          "podpis": "Katalog floty: 31 jednostek z filtrami klas i typów"
-        }
-      ]
-    },
-    {
-      "nazwa": "Interaktywne wyprawy miejskie · Toruń",
-      "typ": "Gry miejskie",
-      "status": "na-zyczenie",
-      "zdanie": "Platforma gier miejskich dostępna przez cały sezon. Uczestnicy mają konta i system osiągnięć, a organizator otrzymuje statystyki.",
-      "obraz": "assets/kafle/wyprawy-torun.webp",
-      "alt": "Fragment profilu uczestnika gry na telefonie w stylu fantasy: ciemnozielona karta postaci z poziomem i paskiem doświadczenia oraz siatka ośmiu osiągnięć, pięć zdobytych.",
-      "kadr": "pionowy",
-      "galeria": [
-        {
-          "obraz": "assets/galeria/wyprawy-torun-1.webp",
-          "alt": "Portal gracza w stylu fantasy: przełącznik stylu (historyczny, cyberpunk, fantasy), ciemnozielona karta postaci z poziomem i paskiem doświadczenia oraz siatka osiągnięć.",
-          "podpis": "Profil uczestnika w stylu fantasy"
-        },
-        {
-          "obraz": "assets/galeria/wyprawy-torun-2.webp",
-          "alt": "Ilustracja z filmu otwierającego pierwszą wyprawę: pięć postaci na nocnej, mokrej od deszczu ulicy — mężczyzna w okularach, kobieta w sukni z księgą, postać w masce lekarza dżumy z kolbą zielonego płynu, mężczyzna w płaszczu z krzyżem i kosturem oraz młody mężczyzna w kamizelce. Na pierwszym planie stół ze świecą w latarni, zwojami i otwartą księgą.",
-          "podpis": "Postacie z pierwszej odsłony gry"
-        },
-        {
-          "obraz": "assets/galeria/wyprawy-torun-3.webp",
-          "alt": "Ten sam portal w stylu historycznym: jasne, piaskowe tło, karta postaci z ceglanym obramowaniem i siatka osiągnięć.",
-          "podpis": "Styl historyczny"
-        },
-        {
-          "obraz": "assets/galeria/wyprawy-torun-4.webp",
-          "alt": "Ten sam portal w stylu cyberpunk: granatowe tło z fioletowymi i turkusowymi akcentami.",
-          "podpis": "Styl cyberpunk: jedna platforma, różne narracje"
-        }
-      ]
-    },
-    {
-      "nazwa": "Mapa zieleni Torunia",
-      "typ": "Kultura i turystyka",
-      "status": "na-zyczenie",
-      "zdanie": "Sezonowa mapa zieleni miejskiej: pokazuje, co kwitnie w danym tygodniu i ile potrwa sezon w poszczególnych miejscach. W planerze z wybranych punktów powstaje trasa spaceru.",
-      "obraz": "assets/kafle/mapa-zieleni.webp",
-      "alt": "Mapa zieleni Torunia: pasek „Co teraz” z miejscami, w których trwa sezon, filtry pory roku i dzielnic, mapa miasta z pinezkami i lista miejsc.",
-      "atrybucja": "Podkład mapy © autorzy OpenStreetMap",
-      "kadr": "poziomy",
-      "galeria": [
-        {
-          "obraz": "assets/galeria/mapa-zieleni-1.webp",
-          "alt": "Widok mapy: pasek „Co teraz” z czterema miejscami, w których trwa sezon, filtry pory roku i dzielnic, mapa Torunia z pinezkami i przykładowe trasy.",
-          "podpis": "Mapa miejsc, w których trwa sezon"
-        },
-        {
-          "obraz": "assets/galeria/mapa-zieleni-2.webp",
-          "alt": "Zakładka Atlas, karta „Dziki brzeg Wisły”: zdjęcie zarośniętego brzegu rzeki z piaszczystą łachą, krótki opis miejsca i dwa paski sezonów (kra na Wiśle, zielony brzeg) z liczbą dni do ich początku.",
-          "podpis": "Atlas: karta „Dziki brzeg Wisły”"
-        },
-        {
-          "obraz": "assets/galeria/mapa-zieleni-3.webp",
-          "alt": "Karta „Bzy na Bydgoskim Przedmieściu”: zbliżenie kwitnącego bzu, opis spaceru bocznymi uliczkami dzielnicy i pasek sezonu kwitnienia (25 kwietnia – 25 maja).",
-          "podpis": "Atlas: karta „Bzy na Bydgoskim Przedmieściu”"
-        },
-        {
-          "obraz": "assets/galeria/mapa-zieleni-4.webp",
-          "alt": "Zakładka Planer: kreator spaceru z tempem, czasem i dystansem oraz podgląd rozmowy z mapą, w której zdanie zamienia się w trasę.",
-          "podpis": "Planer spaceru: tempo, czas i dystans"
-        },
-        {
-          "obraz": "assets/galeria/mapa-zieleni-5.webp",
-          "alt": "Zakładka Paszport: zielony paszport z siatką pieczęci miejsc do odwiedzenia i zadaniem na teraz.",
-          "podpis": "Paszport z pieczęciami odwiedzonych miejsc"
-        }
-      ]
-    },
-    {
       "nazwa": "Konsultacje: nocna sprzedaż alkoholu w Krośnie",
       "typ": "Partycypacja",
       "status": "na-zyczenie",
@@ -275,81 +325,31 @@
       ]
     },
     {
-      "nazwa": "ISKRA: Atlas głosów, ul. Sienkiewicza",
-      "typ": "Partycypacja",
-      "status": "na-zyczenie",
-      "zdanie": "Opinie mieszkańców zebrane podczas 26 spacerów badawczych, opracowane jako materiał do planowania dzielnicy twórczej. Badanie terenowe przeprowadzili studenci psychologii.",
-      "obraz": "assets/kafle/iskra-atlas-glosow.webp",
-      "alt": "Dwa zdjęcia starej zajezdni tramwajowej obok siebie: z lewej obecny stan (ceglane hale z bramami i torowisko), z prawej wizualizacja AI tego samego miejsca jako wieczornego placu z girlandami świateł i ludźmi przy stolikach.",
+      "nazwa": "Żagle 2026, Szczecin",
+      "typ": "Kultura i turystyka",
+      "status": "otwarte",
+      "zdanie": "Przewodnik po festiwalu: 31 jednostek i 14 miejsc wydarzeń. Na podstawie odpowiedzi na cztery pytania strona przygotowuje indywidualny plan zwiedzania.",
+      "obraz": "assets/kafle/zagle-2026.webp",
+      "alt": "Strona „Żagle 2026 · Szczecin nad Odrą”: nagłówek z datami 14–16 VIII 2026, menu (Mapa, Ułóż plan, Flota, Rejsy, Czego brakuje), przełącznik dni i rysowana mapa nabrzeży Odry z ponumerowanymi miejscami wydarzeń.",
       "kadr": "poziomy",
+      "przyciski": [
+        { "etykieta": "Otwórz", "adres": "https://lucid-academy.github.io/ai-lab/zagle-2026-karta-morska.html" }
+      ],
       "galeria": [
         {
-          "obraz": "assets/galeria/iskra-atlas-glosow-1.webp",
-          "alt": "Blok „Stara zajezdnia tramwajowa” z sekcji Wizualizacje potencjału: zdjęcie obecnego stanu (ceglane hale z bramami i torowisko) oraz wizualizacja AI tego samego miejsca jako wieczornego placu spotkań z girlandami świateł.",
-          "podpis": "Stara zajezdnia: stan obecny i wizualizacja AI"
+          "obraz": "assets/galeria/zagle-2026-1.webp",
+          "alt": "Nagłówek „Żagle 2026 · Szczecin nad Odrą” (14–16 VIII 2026, 31 jednostek, 14 miejsc), przełącznik dni i rysowana mapa nabrzeży Odry z ponumerowanymi miejscami wydarzeń.",
+          "podpis": "Mapa nabrzeży z miejscami wydarzeń"
         },
         {
-          "obraz": "assets/galeria/iskra-atlas-glosow-2.webp",
-          "alt": "Sekcja „Charakterystyka uczestników”: pięć liczb, m.in. średnia i mediana wieku, oraz wykresy płci, ról i stażu na Bydgoskim Przedmieściu.",
-          "podpis": "Charakterystyka uczestników badania"
+          "obraz": "assets/galeria/zagle-2026-2.webp",
+          "alt": "Sekcja „Twój plan”: trzy przystanki w sobotę po południu z godzinami, miejscem i czasem przejścia między nimi oraz podpowiedź na wypadek deszczu.",
+          "podpis": "Indywidualny plan dnia na podstawie czterech odpowiedzi"
         },
         {
-          "obraz": "assets/galeria/iskra-atlas-glosow-3.webp",
-          "alt": "Wykres „Miejsca wskazywane przez respondentów”: od Parku Bydgoskiego, wskazanego w 24 z 26 raportów, w dół, z kolorem oceny.",
-          "podpis": "Najczęściej wskazywane miejsca"
-        }
-      ]
-    },
-    {
-      "nazwa": "Szczeciński Dziennik Sezonu",
-      "typ": "Analizy",
-      "status": "na-zyczenie",
-      "zdanie": "Analiza ruchu turystycznego dla zarządu: struktura i sezonowość przyjazdów w ujęciu miesięcznym i rocznym.",
-      "obraz": "assets/kafle/szczecinski-dziennik-sezonu.webp",
-      "alt": "Mapa Europy z liniami przyjazdów gości zagranicznych zbiegającymi się w Szczecinie; grubość linii odpowiada liczbie gości, a same liczby są rozmyte.",
-      "kadr": "poziomy",
-      "galeria": [
-        {
-          "obraz": "assets/galeria/szczecinski-dziennik-sezonu-1.webp",
-          "alt": "Widok „Skąd przypływają goście zagraniczni”: mapa Europy z liniami przyjazdów do Szczecina, przełączniki grupy (turyści, jednodniowi) i okresu oraz ranking krajów z udziałem w ogóle gości, od Niemiec, Ukrainy i Wielkiej Brytanii. Liczby gości rozmyte.",
-          "podpis": "Kraje pochodzenia gości zagranicznych"
-        },
-        {
-          "obraz": "assets/galeria/szczecinski-dziennik-sezonu-2.webp",
-          "alt": "Wykres „Sierpień względem lipca”: iloraz liczby odwiedzających w sierpniu i w lipcu w latach 2023–2026 dla sześciu grup, od turystów krajowych po jednodniowych gości z Niemiec, z opisem ograniczeń porównania.",
-          "podpis": "Sierpień na tle lipca w czterech kolejnych latach"
-        },
-        {
-          "obraz": "assets/galeria/szczecinski-dziennik-sezonu-3.webp",
-          "alt": "Róże miesięcy dla gości z poszczególnych krajów: dla każdego kraju rozkład rocznej liczby gości na miesiące i wyróżniony miesiąc szczytowy, np. sierpień dla Niemiec i wrzesień dla Ukrainy. Łączne liczby gości rozmyte.",
-          "podpis": "Rozkład przyjazdów w ciągu roku według krajów"
-        }
-      ]
-    },
-    {
-      "nazwa": "Ciepło Bydgoszczy 2040",
-      "typ": "Analizy",
-      "status": "na-zyczenie",
-      "zdanie": "Analiza ekspozycji osiedli na ETS2 i scenariusz ciepłownictwa do 2040 roku, przygotowane na podstawie danych publicznych.",
-      "obraz": "assets/kafle/cieplo-bydgoszczy-2040.webp",
-      "alt": "Widok „Osiedla i ekspozycja na ETS2”: mapa osiedli Bydgoszczy w pięciu klasach liczby urządzeń na paliwo stałe na 1000 mieszkańców, obok panel z danymi dla całego miasta i legenda.",
-      "atrybucja": "Podkład mapy © autorzy OpenStreetMap",
-      "kadr": "poziomy",
-      "galeria": [
-        {
-          "obraz": "assets/galeria/cieplo-bydgoszczy-2040-1.webp",
-          "alt": "Widok „Osiedla i ekspozycja na ETS2”: pasek statusu danych, mapa osiedli Bydgoszczy na podkładzie OpenStreetMap w pięciu klasach liczby urządzeń na paliwo stałe na 1000 mieszkańców oraz panel miasta: 176,0 km², 18 395 urządzeń, 61,2 na 1000 mieszkańców i szacowany koszt ETS2 dla domu na węglu.",
-          "podpis": "Mapa osiedli: urządzenia na paliwo stałe i ekspozycja na ETS2"
-        },
-        {
-          "obraz": "assets/galeria/cieplo-bydgoszczy-2040-2.webp",
-          "alt": "Scenariusz 2040: suwaki założeń (modernizacja budynków, pompy ciepła, źródła niskoemisyjne, odzysk ciepła, cena uprawnień ETS2) i wynik dla 2040 roku: zapotrzebowanie na ciepło, redukcja emisji, nakłady, roczny koszt systemu oraz wykresy ścieżki emisji i miksu dostaw ciepła.",
-          "podpis": "Scenariusz 2040: założenia i wynik"
-        },
-        {
-          "obraz": "assets/galeria/cieplo-bydgoszczy-2040-3.webp",
-          "alt": "Początek widoku „Scenariusz ciepła do 2040”: roczny koszt ogrzewania domu jednorodzinnego na węglu dziś i od 2028 roku oraz ocena, czy system ciepłowniczy spełnia kryterium efektywnego systemu.",
-          "podpis": "Koszt ogrzewania gospodarstwa i ocena systemu ciepłowniczego"
+          "obraz": "assets/galeria/zagle-2026-3.webp",
+          "alt": "„Flota Żagli 2026”: wyszukiwarka, filtry klas i typów oraz karty żaglowców ze zdjęciami, m.in. Kapitan Borchardt, Albert Johannes, Minerva i Loth Loriën.",
+          "podpis": "Katalog floty: 31 jednostek z filtrami klas i typów"
         }
       ]
     }
