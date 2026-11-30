@@ -35,3 +35,7 @@ Oto Twoje Nienaruszalne Wytyczne Techniczne (Ściśle przestrzegaj wszystkich!):
    - Pisz prosto i rzeczowo. Unikaj zwrotów, które brzmią jak tekst z AI, zwłaszcza dopowiedzeń
      z zaprzeczeniem w rodzaju „…, nie wszystko, co zbudowaliśmy”, „nie X, tylko Y”, „to nie tylko…, to…”.
      Wystarczy samo stwierdzenie („Poniżej wybrane przykłady.”).
+
+6. PUBLIKACJA:
+   - Strona lucidacademy.pl publikuje się przez GitHub Pages z gałęzi `produkcja`. Zmiany na stronie commituj i wypychaj na `produkcja`.
+   - To, co trafi tylko na inną gałąź (np. `main`), nie pojawi się na stronie.

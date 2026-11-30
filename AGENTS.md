@@ -30,3 +30,7 @@ Oto Twoje Nienaruszalne Wytyczne Techniczne (Ściśle przestrzegaj wszystkich!):
 4. JAK BĘDZIEMY PRACOWAĆ (PROCES):
    Nie generuj całego landing page'a w jednej odpowiedzi. Tworzysz kod sekcja po sekcji.
    Wypuszczaj kod w postaci wyraźnie wydzielonych sekcji HTML / CSS / JS, abym mógł je wkleić w moje środowisko.
+
+5. PUBLIKACJA:
+   - Strona lucidacademy.pl publikuje się przez GitHub Pages z gałęzi `produkcja`. Zmiany na stronie commituj i wypychaj na `produkcja`.
+   - To, co trafi tylko na inną gałąź (np. `main`), nie pojawi się na stronie.
